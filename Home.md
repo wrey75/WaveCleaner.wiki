@@ -1,6 +1,6 @@
 # Java Wave Cleaner
 
-This is a software mainly based on the [gwc (Gtk Wave Cleaner)](https://github.com/AlisterH/gwc) maintained by [AlisterH](https://github.com/AlisterH). There are some differences in the philosophy.
+This is a software similar to [gwc (Gtk Wave Cleaner)](https://github.com/AlisterH/gwc) maintained by [AlisterH](https://github.com/AlisterH). There are some differences in the philosophy and not based on the same language.
 
 Here the main points:
 - This software is JAVA (not C/C++) due to portability facilities. Once a JRE (Java Runtime Environment) is installed, you can start the attached JAR file by double-clicking on it. This should work everywhere. Then I expect good results both on Mac and PC.
