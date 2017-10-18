@@ -7,3 +7,4 @@ Several links that could help for the development of the product:
  - http://www-master.ufr-info-p6.jussieu.fr/2010/Debruitage-conjoint-des-bruits French document about noise reduction. I have to contact the author to know more about this work.
  - [gwc](https://github.com/AlisterH/gwc): the original GTKWave Cleaner (aka [Gnome Wave Cleaner](http://gwc.sourceforge.net/))
 - [http://jeanluc.rigal.free.fr/files/principe-disque-vynil.pdf](http://jeanluc.rigal.free.fr/files/principe-disque-vynil.pdf): All the principles of the vinyle disc. Very instructive (in French).
+- https://www.st-andrews.ac.uk/~jcgl/Scots_Guide/iandm/part12/page2.html
