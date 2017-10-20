@@ -1,7 +1,7 @@
 ## Next release
 
 The road map for the next version (expected to be v0.80) are:
-- [ ] Running smoothly the first filter ([decrackling](https://github.com/wrey75/WaveCleaner/blob/master/src/main/java/com/oxande/wavecleaner/filters/DecrackleFilter.java))
+- [x] Running smoothly the first filter ([decrackling](https://github.com/wrey75/WaveCleaner/blob/master/src/main/java/com/oxande/wavecleaner/filters/DecrackleFilter.java))
 - [ ] Haveing a button to switch on and switch off the filter.
 - [ ] Move the working files in the user's directory ([#1](/wrey75/WaveCleaner/issues/2)).
 - [ ] Save the final file (applying filters).
