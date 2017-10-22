@@ -7,11 +7,13 @@ The road map for the next version (expected to be v0.80) are:
 
 This version is expected to be very incomplete but a good base for future developments. Not usable because some very basic feature will missing like saving the corrected sound. The version 0.80 is typically a demo (or a proof of concept).
 
-## Release planning
+## Future releases
 
-- [ ] v0.80 (expected Nov. 2017): not usable but sufficient to check the proof of concept.
-- [ ] v0.90 (expected Jan. 2018): including only the decrackling filter but with the capability to change the size of the window. Save the filtered sound.
-- [ ] v1.00 (expected March 2018): Adding basic tracks capabilities for saving each track on a separated file.
+Find [here](/wrey75/WaveCleaner/releases) the past releases.
+
+- v0.80 (expected Nov. 2017): not usable but sufficient to check the proof of concept.
+- v0.90 (expected Jan. 2018): including only the decrackling filter but with the capability to change the size of the window. Save the filtered sound.
+- v1.00 (expected March 2018): Adding basic tracks capabilities for saving each track on a separated file.
 
 ## Features for long-term versions
 
@@ -25,7 +27,7 @@ Here are expected:
 - [ ] Save the final file (applying filters).
 
 ### Controller capabilities (link to the controller filter)
-- [ ] Having a button to switch on and switch off each implemented filters.
+- [x] Having a button to switch on and switch off each implemented filters.
 - [ ] Switching between the filtered sound and the original sound.
 - [ ] Having the monaural original sound in the left speaker and the monaural filtered one in the right speaker.
 - [ ] Listening the difference betwen the filtered and the original sound.
