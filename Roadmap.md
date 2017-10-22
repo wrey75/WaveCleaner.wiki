@@ -2,7 +2,7 @@
 
 The road map for the next version (expected to be v0.80) are:
 - [x] Running smoothly the first filter ([decrackling](https://github.com/wrey75/WaveCleaner/blob/master/src/main/java/com/oxande/wavecleaner/filters/DecrackleFilter.java))
-- [ ] Adding the controller (see "Controller capabilities" below)
+- [x] Adding the controller (see "Controller capabilities" below)
 - [ ] Move the working files in the user's directory ([#2](/wrey75/WaveCleaner/issues/2)).
 
 This version is expected to be very incomplete but a good base for future developments. Not usable because some very basic feature will missing like saving the corrected sound. The version 0.80 is typically a demo (or a proof of concept).
