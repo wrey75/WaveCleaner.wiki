@@ -8,3 +8,4 @@ Several links that could help for the development of the product:
  - [gwc](https://github.com/AlisterH/gwc): the original GTKWave Cleaner (aka [Gnome Wave Cleaner](http://gwc.sourceforge.net/))
 - [http://jeanluc.rigal.free.fr/files/principe-disque-vynil.pdf](http://jeanluc.rigal.free.fr/files/principe-disque-vynil.pdf): All the principles of the vinyle disc. Very instructive (in French).
 - https://www.st-andrews.ac.uk/~jcgl/Scots_Guide/iandm/part12/page2.html
+- [GramoFile](http://www.opensourcepartners.nl/~costar/gramofile/): from Audacity links, a very interesting software but 7 years old. Sources include a very interesting file about _Signal Processing in GramoFile_ including a good explanation about chaining the filters the same way than I do.
