@@ -10,25 +10,25 @@ or the algorithms have to be changed to accomodate nonlinear real-time
 editors like video editing software.
 
 WaveCleaner is using cascading filters. We push the sound to the first filter,
-then the filtered sound is delvered to the second filter and so on. The
-last filter delivers to the controller (this is the last filter) then to the
+then the filtered sound is delivered to the second filter and so on. The
+last filter delivers the sound (this is the preamplifier filter) to the
 speakers.
 
-The controller is the last audio filter in the chain. Its role is to do
-some mixes before delievering the final sound. The controller has 2
+The preamplifier is the last audio filter in the chain. Its role is to do
+some mixes before delivering the final sound. The controller has 2
 inputs: the last filter of the chain and the original audio stream. The user
 can switch from the original audio to the filtered one in real time. This is
 the way to control the filtering is done in a good manner.
 
-In addition, the controller has user ficilities:
-- there is a volume knob (to amplifythe signal if too low),
-- selectting the input (original versus filtered),
+In addition, the controller has user facilities:
+- there is a volume knob (to amplify the signal if too low),
+- selecting the input (original versus filtered),
 - having filtered audio on the left channel and original one on the right channel,
 - some other filtering depending of the capability of the controller.
 
-
-Note the controller can be just a "switch" between original and filtered.
-Volume can be done in a dedicated filter placed after the controller.
+Note the preamplifier can be just a "switch" between original and filtered.
+Volume can be done in a dedicated filter placed after the controller but for
+preamplifier contains both for performance.
 
 ## Disable filters
 
@@ -41,7 +41,8 @@ class is an extension of the `UGen` class from the Minim library. When the last
 filtered samples have been played, the raw input of the previous filter is
 sent to the next filter.
 
-This avoid the "unpatching" which is not easy to deal with.
+This avoid the "unpatching" which is not easy to deal with (the pactching is
+a very useful facility offered by the Minim library).
 
 ## Synchronicity of the filtered and original audio
 
@@ -57,20 +58,21 @@ write one sample. A sample can be MONO or STEREO (or even more).
 Our filtering is more complex: for decrackling, we nee a window of several
 samples then, we output them when they are all processed.
 
-This is why the `AudioFilter` are based on array of data rather than unique
-samples. The samples comes from the audio stream, processed and transmitted
+This is why the `AudioFilter` is based on array of data rather than unique
+samples. The samples comes from the audio stream, is processed and transmitted
 to the next filter.
 
 We have a limitation: we must generate _strictly_ the same number of samples 
 we consume. This is necessary to ensure the two sources coming to the
-controller are synchronized.
+preamplifier are synchronized.
 
 This is why the caching is used to speed up the processing. The cache is
-read through the `getInput()` method which accept 2 parameters: the number
+read through the `getSamples()` method which accept 2 parameters: the number
 of samples to read and consume and the number of samples to read-ahead.
 
-The number of samples "read ahead" means the samples are kept in the cache
-and will be read again the next time the `getInput()` is called.
+The number of samples "read ahead" (used as the second parameter) means 
+the samples kept in the cache. They  will be read again the next 
+time the `getSamples()` is called.
 
 This "read-ahead" is very useful for some filters working with "ahead" data.
 For example, the decrackling use a window of `n` samples but we need twice the
@@ -82,7 +84,7 @@ ahead is read but not consumed).
 
 ## Real-time
 
-Because the ouput is 48kHz sampling, we *only* process 48000 samples (96000
+Because the output is 48kHz sampling, we *only* process 48000 samples (96000
 because of the STEREO) per second. The filtering chain has to have a faster
 speed. On an average CPU, it is not very hard to achieve.
 
@@ -101,7 +103,7 @@ this under/over-sampling will be necessary for 192kHz sounds.
 
 ## Recording
 
-When the filters are fine-grained adjusted, the recording will "silenly" read
+When the filters are fine-grained adjusted, the recording will "silently" read
 at the maximum speed the audio stream, applying the filter at the maximum of
 quality and rendering a new sound file uncompressed having the same file name
 than the source but with the string ".final" added because the extension.
