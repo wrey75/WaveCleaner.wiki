@@ -3,7 +3,7 @@
 The road map for the next version (expected to be v0.80) are:
 - [x] Running smoothly the first filter ([decrackling](https://github.com/wrey75/WaveCleaner/blob/master/src/main/java/com/oxande/wavecleaner/filters/DecrackleFilter.java))
 - [x] Adding the preamplifier (see "Preamplifier capabilities" below)
-- [ ] Move the working files in the user's directory ([#2](/wrey75/WaveCleaner/issues/2)).
+- [x] Move the working files in the user's directory ([#2](/wrey75/WaveCleaner/issues/2)).
 
 This version is expected to be very incomplete but a good base for future developments. Not usable because some very basic feature will missing like saving the corrected sound. The version 0.80 is typically a demo.
 
@@ -11,7 +11,7 @@ This version is expected to be very incomplete but a good base for future develo
 
 Find [here](/wrey75/WaveCleaner/releases) the past releases.
 
-- v0.80 (expected Nov. 2017): not usable but sufficient to have a good overview of the capabilities and be able to test performances and UI environement.
+- v0.80 (expected Nov. 2017): not usable but sufficient to have a good overview of the capabilities and be able to test performances and UI environment.
 - v0.90 (expected Jan. 2018): be able to save the resulting sound.
 - v1.00 (expected March 2018): Adding basic tracks capabilities for saving each track on a separated file.
 
@@ -26,15 +26,15 @@ Here are expected:
 - [ ] Undersampling the original sound to save CPU on entry-level machines (this is typically under the responsability of the [AudioDocumentPlayer](/wrey75/WaveCleaner/blob/master/src/main/java/com/oxande/wavecleaner/filters/AudioDocumentPlayer.java)).
 - [ ] Save the final file (applying filters).
 
-### Controller capabilities (link to the controller filter)
+### Preamplifier capabilities (link to the preamplifier filter)
 - [x] Having a button to switch on and switch off each implemented filters.
 - [x] Switching between the filtered sound and the original sound.
 - [x] Having the monaural original sound in the left speaker and the monaural filtered one in the right speaker.
 - [x] Listening the difference between the filtered and the original sound.
-- [x] Adjusting the volume (amplication) of the output signal to normalize and use the full range of the soundcard.
+- [x] Adjusting the volume (amplification) of the output signal to normalize and use the full range of the soundcard.
 Note this is a way to have louder sound but you can easily go over the "maximum" level of 0dB. Then to be used
 carefully.
-- [ ] Add a VU meter including the gain provided by the preamplifier. 
+- [x] Add a VU meter including the gain provided by the preamplifier. 
 
 ### Tracks capabilities
 - [ ] Selecting the tracks automatically.
