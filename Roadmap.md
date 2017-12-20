@@ -43,9 +43,9 @@ carefully.
 - [ ] Applying filters by "track" rather than globally.
 
 ## Filters
-- [x] Decrakling filter
+- [x] Decrakling filter.
+- [x] Declicking filter (based on Audacity for detection but using spline reconstruction instead of original code for sound reconstruction). A light has been added to show when clicking is removed. The click width is specified in milliseconds rather than samples.
 - [ ] Denoising filters (applying FFT "stamp" on the full recording).
-- [ ] Declicking filter.
 - [ ] [High-pass](https://en.wikipedia.org/wiki/High-pass_filter) filter.
 - [ ] [Low-pass](https://en.wikipedia.org/wiki/Low-pass_filter) filter.
 - [ ] [Equalization](https://en.wikipedia.org/wiki/Equalization_(audio)).
